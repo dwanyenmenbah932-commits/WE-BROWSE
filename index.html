@@ -74,7 +74,7 @@ document.getElementById('sites').innerHTML=shortcuts.map(s=>`<button class="site
 
 function normalize(q){
  q=q.trim();
- if(!q.includes('.')||q.includes(' ')) return 'https://duckduckgo.com/?q='+encodeURIComponent(q);
+ if(!q.includes('.')||q.includes(' ')) return 'https://www.google.com/search?=+encodeURIComponent(q);
  return q.startsWith('http')?q:'https://'+q;
 }
 function renderTabs(){
