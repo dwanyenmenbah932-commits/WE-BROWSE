@@ -83,7 +83,7 @@ function renderTabs(){
 function visit(q){
  const url=normalize(q);
  tabs[current]={title:url.replace('https://','').split('/')[0],url};
- input.value=url;home.style.display='none';frame.style.display='block';frame.src=url;panel.style.display='none';
+ input.value=url;home.style.display='none';frame.style.display='block'; location.href=url;panel.style.display='none';
  let h=JSON.parse(localStorage.history||'[]');h.unshift(url);localStorage.history=JSON.stringify([...new Set(h)].slice(0,50));
  renderTabs();
 }
